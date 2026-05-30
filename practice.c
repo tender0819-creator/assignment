@@ -4,7 +4,7 @@ int main(){
 	
 	int i = 1;
 
-	int k = 0;
+	int k = 2;
 
 	return 0;
 
